@@ -1,0 +1,61 @@
+Class_ID,Class_Name,Train,Val,Test,Total,Train_Status
+35,Plastified paper bag,0,0,0,0,Missing
+3,Carded blister pack,0,1,0,1,Missing
+1,Battery,1,1,0,2,Very Low
+24,Other plastic cup,2,0,0,2,Very Low
+48,Plastic glooves,2,1,1,4,Very Low
+41,Polypropylene bag,2,1,0,3,Very Low
+19,Pizza box,2,1,0,3,Very Low
+37,Six pack rings,3,2,0,5,Very Low
+56,Paper straw,3,1,0,4,Very Low
+25,Food waste,3,4,1,8,Very Low
+44,Tupperware,4,0,0,4,Very Low
+53,Shoe,5,2,0,7,Very Low
+23,Glass cup,5,1,0,6,Very Low
+54,Squeezable tube,5,1,1,7,Very Low
+2,Aluminium blister pack,5,1,0,6,Very Low
+11,Aerosol,5,3,2,10,Very Low
+13,Toilet tube,5,0,0,5,Very Low
+22,Foam cup,6,6,1,13,Very Low
+52,Scrap metal,6,10,4,20,Very Low
+43,Spread tub,6,2,1,9,Very Low
+26,Glass jar,6,0,0,6,Very Low
+47,Other plastic container,6,0,0,6,Very Low
+28,Metal lid,7,0,3,10,Very Low
+32,Wrapping paper,8,3,1,12,Very Low
+15,Egg carton,10,1,0,11,Low
+46,Foam food container,10,4,1,15,Low
+30,Magazine paper,11,1,0,12,Low
+38,Garbage bag,17,8,6,31,Low
+34,Paper bag,20,5,1,26,Low
+51,Rope & strings,22,5,2,29,Low
+31,Tissues,25,8,9,42,Low
+18,Meal carton,25,3,2,30,Low
+49,Plastic utensils,27,7,3,37,Low
+45,Disposable food container,27,7,4,38,Low
+42,Crisp packet,29,3,7,39,Low
+4,Other plastic bottle,29,15,6,50,Low
+16,Drink carton,32,8,5,45,Moderate
+10,Food Can,33,1,0,34,Moderate
+40,Single-use carrier bag,36,22,3,61,Moderate
+17,Corrugated carton,42,16,6,64,Moderate
+20,Paper cup,44,13,10,67,Moderate
+0,Aluminium foil,45,11,6,62,Moderate
+27,Plastic lid,51,21,5,77,Moderate
+33,Normal paper,59,14,8,81,Moderate
+14,Other carton,66,18,9,93,Moderate
+8,Metal bottle cap,66,6,8,80,Moderate
+21,Disposable plastic cup,67,27,10,104,Moderate
+50,Pop tab,70,23,6,99,Moderate
+6,Glass bottle,73,21,10,104,Moderate
+57,Styrofoam piece,88,17,6,111,Moderate
+55,Plastic straw,122,28,7,157,High
+9,Broken glass,132,5,1,138,High
+7,Plastic bottle cap,133,54,22,209,High
+12,Drink can,154,58,17,229,High
+39,Other plastic wrapper,157,75,28,260,High
+29,Other plastic,170,56,47,273,High
+5,Clear plastic bottle,201,58,25,284,High
+58,Unlabeled litter,296,173,47,516,High
+36,Plastic film,311,101,37,449,High
+59,Cigarette,413,114,140,667,High

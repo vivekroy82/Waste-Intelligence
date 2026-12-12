@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*api_key*
+*secret*
+
+# Datasets and training outputs
+dataset/
+runs/
+outputs/
+*.cache
+
+# Model weights
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Personal documents and internship files
+*.pdf
+*.docx
+*.pptx
+*.key
+*.pages
+*Certificate*
+*Offer* 
+
+# IDE
+.vscode/
