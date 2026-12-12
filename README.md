@@ -31,13 +31,6 @@ Model Evaluation
 
 The YOLO11n experiments were evaluated using precision, recall, mAP50, and mAP50–95.
 
-Best-performing configuration:
-
-* Image size: 1024 × 1024
-* Precision: 31.35%
-* Recall: 28.18%
-* mAP50: 20.95%
-* mAP50–95: 17.14%
 
 These results represent an experimental model and are not intended for production-level deployment.
 
